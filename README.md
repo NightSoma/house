@@ -10,15 +10,19 @@ You find yourself in a mysterious, seemingly abandoned house. But you're not alo
 
 Getting started is easy:
 
-1. Make sure you have Python 3.13 or higher installed.
-2. Clone this repository to your local machine.
-3. Open your terminal, navigate to the project directory, and run the game:
-
+1.  Make sure you have Python 3.13 or higher installed.
+2.  Clone this repository to your local machine.
+3.  Open your terminal, navigate to the project directory, and run the game:
     ```bash
     python game.py
     ```
+4.  Just follow the on-screen prompts to make your move. Good luck!
 
-4. Just follow the on-screen prompts to make your move. Good luck!
+## Gameplay Video
+
+Click the thumbnail below to watch a short video of the gameplay:
+
+[![House Gameplay Video](https://img.youtube.com/vi/AamjnSQYVAU/0.jpg)](https://youtu.be/AamjnSQYVAU)
 
 ## Gameplay Mechanics
 
