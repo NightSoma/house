@@ -1,0 +1,40 @@
+# Byte-code / cache
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints
+
+# Distribution / packaging
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.Python
+
+# Virtual environments
+.env
+.venv
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Editor-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Log and database files
+*.log
+*.sqlite3
+*.db
+
+# OS-generated files
+.DS_Store
+.Trashes
+Thumbs.db

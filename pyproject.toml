@@ -1,0 +1,18 @@
+[project]
+name = "house"
+version = "0.1.0"
+description = "A simple text-based role-playing game in Python."
+authors = [
+    {name = "Roman", email = "your@email.com"},
+]
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+    "Topic :: Games/Entertainment :: Role-Playing",
+]
+dependencies = []
